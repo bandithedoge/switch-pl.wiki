@@ -11,5 +11,12 @@ System menu dumps are pretty useless by themselves. We need a way to extract the
 * Open a command line and `cd` to that folder.
 * Type in `hactool -k prod.keys --romfsdir=romfs XXXXXXXXXXXXXXXX.nca`, where `XXXXXXXXXXXXXXXX.nca` is the name of the NCA file you want to extract.
 * A new folder called `romfs` will be created. The NCA file's contents will be extracted there.
-* Navigate to `romfs/message/<language>/` and copy its contents to another directory. Replace `<language>` with the language you want to replace. In this case, we'll be replacing EUen.
+* Navigate to `romfs/message/<language>/` and copy the SZS files to another directory. Replace `<language>` with the language you want to replace. In this case, we'll be replacing EUen.
 * Delete the `romfs` folder and repeat the process for every NCA file.
+* Download [SARC Tool](https://github.com/aboood40091/SARC-Tool/releases/latest) and extract the contents of zip file to the same directory where your extracted SZS files are located.
+* `cd` to that folder.
+* Type in `sarc_tool main -o <file>` and replace <file> with your SZS files's name.
+* You'll get a MSBT file. You can now delete the original SZS file.
+* Repeat the process for all SZS files.
+
+Proceed to Translating.
