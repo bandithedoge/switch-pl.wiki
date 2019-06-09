@@ -11,4 +11,4 @@ Read this page if you're having problems with your translation.
 
 * > hactool gives an error and doesn't extract the NCA.
   * [Scenario 1](https://i.imgur.com/OO421sE.png): You're missing keys. A common reason for this is using keys from an earlier firmware version than the titles you dumped.
-  * [Scenario 2](https://i.imgur.com/X40L4uV.png): You probably tried to extract an NSP. Re-read [Extracting the dumps](https://github.com/bandithedoge/switch-pl/wiki/Extracting-the-dumps)
+  * [Scenario 2](https://i.imgur.com/X40L4uV.png): You probably tried to extract an NSP. Re-read [Extracting the dumps](https://github.com/bandithedoge/switch-pl/wiki/Extracting-the-dumps).
