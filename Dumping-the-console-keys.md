@@ -7,4 +7,4 @@ This is something you should've done when first installing CFW on your console, 
 * Follow the on-screen instructions. The keys will be saved to `sd:/switch/prod.keys`.
 * Copy the `prod.keys` file to your PC. You'll need this.
 
-Proceed to Dumping the system menu.
+Proceed to [Dumping the system menu](https://github.com/bandithedoge/switch-pl/wiki/Dumping-the-system-menu).
