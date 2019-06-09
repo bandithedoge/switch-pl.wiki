@@ -7,4 +7,4 @@ You'll need a dump of the system menu. It's possible to extract a NAND backup ma
 * After finding the right title, press A two times and select **Export**. Unfortunately, you have to do this manually for every title you want to dump.
 * Copy the dumped NSP files from `sd:/goldleaf/dump/` to a folder somewhere on your PC.
 
-Proceed to Extracting the dumps.
+Proceed to [Extracting the dumps](https://github.com/bandithedoge/switch-pl/wiki/Extracting-the-dumps).
