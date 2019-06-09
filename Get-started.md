@@ -8,6 +8,7 @@ So you want to translate the system menu to your language. Thank you for making 
   * This might seem like a minor thing but it isn't. Mistakes in your translation can really confuse the user. It's a good idea to have someone else check your translation for potential errors.
 * A lot of time.
   * The Switch system menu is huge and there's a lot of files. It took us over 3 months to complete the first full release.
+* Basic CLI (command line interface) knowledge.
 * A Nintendo Switch running custom firmware (duh)
   * Your console must be on the firmware version you want to make the translation for. The process will (hopefully) never change for newer firmwares.
   * Your CFW must support LayeredFS. Currently all three major CFWs support it by default (SXOS 2.5 doesn't work, use a newer version).
