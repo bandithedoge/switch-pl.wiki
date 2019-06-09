@@ -6,7 +6,7 @@ So you want to translate the system menu to your language. Thank you for making 
   * The software we're using is Windows-only. You might be able to run some of it with Wine but keep your expectations low. If you absolutely have to use Linux or Mac, try a virtual machine with Windows.
   * Make sure that the explorer displays file name extensions. ([screenshot](https://i.imgur.com/XIgRpnX.png))
 * Very good knowledge of English and the language you're translating to.
-  * This might seem like a minor thing but it isn't. Mistakes in your translation can really confuse the user. It's a good idea to have someone else check your translation for potential errors.
+  * This might seem like an obvious thing but it isn't. Mistakes in your translation can really confuse the user. It's a good idea to have someone else check your translation for potential errors.
 * A lot of time.
   * The Switch system menu is huge and there's a lot of files. It took us over 3 months to complete the first full release.
 * Basic CLI (command line interface) knowledge.
