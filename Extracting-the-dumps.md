@@ -19,4 +19,4 @@ System menu dumps are pretty useless by themselves. We need a way to extract the
 * You'll get a MSBT file. You can now delete the original SZS file.
 * Repeat the process for all SZS files.
 
-Proceed to Translating.
+Proceed to [Translating](https://github.com/bandithedoge/switch-pl/wiki/Translating).
