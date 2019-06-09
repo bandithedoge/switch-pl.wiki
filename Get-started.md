@@ -13,4 +13,4 @@ So you want to translate the system menu to your language. Thank you for making 
   * Your console must be on the firmware version you want to make the translation for. The process will (hopefully) never change for newer firmwares.
   * Your CFW must support LayeredFS. Currently all three major CFWs support it by default (SXOS 2.5 doesn't work, use a newer version).
 
-Proceed to Dumping the system menu.
+Proceed to Dumping the console keys.
